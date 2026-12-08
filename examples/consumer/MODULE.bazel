@@ -1,7 +1,7 @@
 module(name = "rules_gradle_offline_maven_consumer")
 
 bazel_dep(name = "curlewlabs_rules_gradle_offline_maven", version = "0.1.0")
-bazel_dep(name = "rules_python", version = "2.4.6")
+bazel_dep(name = "rules_python", version = "2.5.1")
 
 gradle_maven = use_extension("@curlewlabs_rules_gradle_offline_maven//maven:extensions.bzl", "gradle_maven")
 gradle_maven.lock(
